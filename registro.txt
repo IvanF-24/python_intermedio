@@ -1,0 +1,3 @@
+Operación iniciada
+Resultado:1.0
+Operación finalizada

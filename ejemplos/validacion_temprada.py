@@ -11,3 +11,4 @@ def procesar_datos(datos):
     resultado = []
     for item in datos:
         # ...
+        pass
